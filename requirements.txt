@@ -1,4 +1,6 @@
-streamlit==1.51.0
+streamlit==1.51.0; python_version < "3.14"
+# Streamlit 1.51 caps PyArrow below the first CPython 3.14 wheels.
+streamlit==1.55.0; python_version >= "3.14"
 llama-index-core==0.14.26
 llama-index-readers-file==0.8.0
 llama-index-llms-cohere==0.10.0
