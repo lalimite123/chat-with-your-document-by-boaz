@@ -81,7 +81,6 @@ with st.sidebar:
         if st.button("Effacer la conversation"):
             state.messages = []
 
-st.caption("ATELIER DOCUMENTAIRE  /  COHERE")
 st.title(TITLE)
 st.write("Interrogez un document et retrouvez les passages qui étayent chaque réponse.")
 if state.engine is None:
