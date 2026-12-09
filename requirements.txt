@@ -1,0 +1,7 @@
+streamlit==1.51.0
+llama-index-core==0.14.26
+llama-index-readers-file==0.8.0
+llama-index-llms-cohere==0.10.0
+llama-index-embeddings-cohere==0.10.0
+llama-index-postprocessor-cohere-rerank==0.11.0
+pypdf==6.21.4
