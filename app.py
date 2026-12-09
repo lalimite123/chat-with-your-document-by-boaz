@@ -2,11 +2,16 @@
 import hashlib
 import os
 from io import BytesIO
+from pathlib import Path
 
 import streamlit as st
 
 
 def build_engine(data, key):
+    # The bundled cache can be owned by the installer on Streamlit Cloud.
+    cache = Path(os.environ.setdefault("NLTK_DATA", str(Path.home() / "nltk_data")))
+    cache.mkdir(mode=0o700, parents=True, exist_ok=True)
+
     from llama_index.core import Document, PromptTemplate, VectorStoreIndex
     from llama_index.embeddings.cohere import CohereEmbedding
     from llama_index.llms.cohere import Cohere
